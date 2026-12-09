@@ -10,7 +10,7 @@
 </head>
 <body>
     <main class="profile-card">
-        <h1>Lakshmi</h1>
+        <h1>Lakshmi.M</h1>
         <p class="student-id">USN: 4PS25EC064</p>
         <p>I am an electronics student interested in coding, Git, and web development.</p>
 
